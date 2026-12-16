@@ -1,0 +1,16 @@
+# XSim generated files
+xsim.dir/
+.Xil/
+*.jou
+*.log
+*.wdb
+*.vcd
+
+# Local build and regression output
+/out/
+/build/
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
