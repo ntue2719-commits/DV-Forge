@@ -2,7 +2,14 @@
 
 **From RTL Design to Coverage-Driven Verification**
 
-`SystemVerilog` · `UVM 1.2` · `Vivado 2022.2` · `Python` · `SVA`
+[![Learning track: 8 weeks](https://img.shields.io/badge/Learning_Track-8_weeks-1D4ED8?style=flat-square)](ROADMAP.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-047857?style=flat-square)](LICENSE)
+
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-0F766E?style=flat-square)
+[![UVM 1.2](https://img.shields.io/badge/UVM-1.2-0369A1?style=flat-square)](labs/00_environment/README.md)
+[![Vivado 2022.2](https://img.shields.io/badge/Vivado-2022.2-4338CA?style=flat-square)](labs/00_environment/README.md)
+![Python](https://img.shields.io/badge/Python-1D4ED8?style=flat-square)
+![SVA](https://img.shields.io/badge/SVA-0E7490?style=flat-square)
 
 A hands-on learning repository for reusable verification environments, independent reference models, functional coverage, and reproducible regressions. The eight-week track starts with a self-checking ALU testbench and builds toward bus verification IP and an FP32 capstone.
 
