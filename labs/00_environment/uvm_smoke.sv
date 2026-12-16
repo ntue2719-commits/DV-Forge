@@ -56,7 +56,8 @@ endmodule
 
 
 
-/*& {
+/*
+& {
     xelab -L uvm -timescale '1ns/1ps' work.tb -s uvm_smoke -log elaborate_timescale.log
     if ($LASTEXITCODE -ne 0) { throw 'Elaboration failed: xem elaborate_timescale.log' }
 
@@ -67,4 +68,7 @@ endmodule
 
     Select-String -Path positive.log,negative.log -Pattern 'QUAL_UVM_PASS|QUAL_TIMEOUT|UVM_ERROR|UVM_FATAL|\[CHECK\]'
 }
+
+.\scripts\run-xsim.ps1 -Source 'labs/00_environment/uvm_smoke.sv' -Top work.tb -Uvm
+
 */
