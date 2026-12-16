@@ -5,6 +5,7 @@ xsim.dir/
 *.log
 *.wdb
 *.vcd
+/labs/00_environment/*.pb
 
 # Local build and regression output
 /out/
